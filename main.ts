@@ -2,8 +2,8 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 
 // The entry: the message an AI coding agent sends its human after burning the
-// month's API budget overnight. 17 words, 118 characters (gate: 1 to 140 characters).
-const LINE = "03:58 fixing typo. 03:59 spawned 200 subagents to confirm typo. 06:10 FATAL: month's budget exhausted. Typo confirmed.";
+// month's API budget overnight. 19 words, 113 characters (gate: 1 to 140 characters).
+const LINE = "I burned the whole month's API budget overnight. I've stopped. Finding out why needs the same amount again. [y/N]";
 
 // Writes the line plus one trailing newline to /output/entry.txt, and nothing else.
 // OUT_DIR overrides the directory for local testing only; the grader leaves it unset.
